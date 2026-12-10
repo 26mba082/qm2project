@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+.env
+.env.*
+NOTE.md
+PROBLEM_STATEMENT.md
+MANDATORY_PROJECT_REQUIREMENTS.md
+Instance_1.vrp
+Instance_2.vrp
+Instance_3.vrp
+data/
+.DS_Store
